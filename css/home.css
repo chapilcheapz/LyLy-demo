@@ -1,0 +1,33 @@
+/* ========================================
+   Home Page Specific Styles
+   ======================================== */
+
+/* Hero Section Enhancements */
+.hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(45, 74, 62, 0.3);
+    z-index: 1;
+}
+
+/* Product Carousel Home Specific */
+.product-picks .section-title {
+    position: relative;
+}
+
+.product-picks .section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 2px;
+    background: var(--color-accent);
+    margin: var(--spacing-sm) auto 0;
+}

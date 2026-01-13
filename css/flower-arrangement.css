@@ -1,0 +1,210 @@
+/* ========================================
+   Flower Arrangement Page Styles
+   ======================================== */
+
+/* Page Hero */
+.arrangement-hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    padding: var(--spacing-xxl) var(--container-padding);
+    text-align: center;
+    color: var(--color-white);
+}
+
+.arrangement-hero h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 400;
+    letter-spacing: 6px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.arrangement-hero p {
+    font-size: 1rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Tutorial Cards */
+.tutorials-section {
+    padding: var(--spacing-xxl) var(--container-padding);
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.tutorials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.tutorial-card {
+    background: var(--color-white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition-normal);
+}
+
+.tutorial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.tutorial-image {
+    aspect-ratio: 16/10;
+    overflow: hidden;
+    position: relative;
+}
+
+.tutorial-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-slow);
+}
+
+.tutorial-card:hover .tutorial-image img {
+    transform: scale(1.05);
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background: var(--color-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-lg);
+    transition: var(--transition-fast);
+}
+
+.play-button:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+    background: var(--color-accent);
+}
+
+.play-button svg {
+    width: 24px;
+    height: 24px;
+    color: var(--color-primary);
+    margin-left: 4px;
+}
+
+.tutorial-info {
+    padding: var(--spacing-lg);
+}
+
+.tutorial-info .duration {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--color-background-alt);
+    color: var(--color-accent);
+    font-size: 11px;
+    border-radius: 20px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.tutorial-info h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.tutorial-info p {
+    font-size: 14px;
+    color: var(--color-secondary);
+    line-height: 1.6;
+}
+
+/* Tips Section */
+.tips-section {
+    background: var(--color-background-alt);
+    padding: var(--spacing-xxl) var(--container-padding);
+}
+
+.tips-container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.tip-card {
+    background: var(--color-white);
+    padding: var(--spacing-lg);
+    border-radius: 12px;
+    text-align: center;
+    transition: var(--transition-normal);
+}
+
+.tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.tip-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-md);
+}
+
+.tip-icon svg {
+    width: 28px;
+    height: 28px;
+    color: var(--color-white);
+}
+
+.tip-card h4 {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.tip-card p {
+    font-size: 13px;
+    color: var(--color-secondary);
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .tutorials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .tutorials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .arrangement-hero h1 {
+        font-size: 2rem;
+    }
+}

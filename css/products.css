@@ -1,0 +1,189 @@
+/* ========================================
+   Products Page Styles (Modern Redesign)
+   ======================================== */
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    padding: var(--spacing-xxl) var(--container-padding);
+    text-align: center;
+    color: var(--color-white);
+}
+
+.page-header h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 400;
+    letter-spacing: 6px;
+    margin-bottom: var(--spacing-sm);
+    text-transform: uppercase;
+}
+
+.page-header p {
+    font-size: 1rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+    letter-spacing: 1px;
+}
+
+/* Filter Bar */
+.filter-bar {
+    background-color: var(--color-background-alt);
+    padding: var(--spacing-md) var(--container-padding);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.filter-container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 10px 24px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid var(--color-border);
+    background: var(--color-white);
+    color: var(--color-text);
+    border-radius: 25px;
+    cursor: pointer;
+    transition: var(--transition-fast);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--color-primary);
+    color: var(--color-white);
+    border-color: var(--color-primary);
+}
+
+/* Products Grid */
+.products-section {
+    padding: var(--spacing-xxl) var(--container-padding);
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columns for better image size */
+    gap: 40px;
+    /* Generous spacing */
+}
+
+/* Modern Card Style */
+.product-card-full {
+    background: transparent;
+    /* No background for card itself */
+    border: none;
+    box-shadow: none;
+    /* Removed shadow */
+    transition: var(--transition-normal);
+}
+
+.product-card-full:hover {
+    transform: none;
+    /* No lift */
+    box-shadow: none;
+}
+
+.product-card-full .product-image {
+    aspect-ratio: 1;
+    /* Square */
+    overflow: hidden;
+    position: relative;
+    background-color: #F8F8F8;
+    /* Light grey background for image area */
+    margin-bottom: 15px;
+    /* Space between image and text */
+}
+
+.product-card-full .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Cover or contain depending on image style, cover is safer */
+    transition: var(--transition-slow);
+    mix-blend-mode: multiply;
+    /* Helps blend white bg images if needed, optional */
+}
+
+.product-card-full:hover .product-image img {
+    transform: scale(1.05);
+    /* Subtle zoom */
+}
+
+/* Colours Badge */
+.badge-colours {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-family: var(--font-body);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-text);
+    z-index: 2;
+}
+
+/* Details Section - Left Aligned, Clean */
+.product-card-full .product-details {
+    padding: 0;
+    text-align: left;
+}
+
+.product-card-full h3 {
+    font-family: var(--font-body);
+    /* Or Heading font depending on preference */
+    font-size: 0.9rem;
+    font-weight: 400;
+    color: #555;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-card-full .price {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--color-primary);
+    font-weight: 700;
+    /* Bold price */
+    margin: 0;
+    letter-spacing: 0.5px;
+}
+
+/* Removed Button Styles from default view */
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+}
+
+@media (max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-header h1 {
+        font-size: 2rem;
+    }
+}
